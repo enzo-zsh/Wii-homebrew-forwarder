@@ -1,0 +1,6 @@
+THIS WAD CONTAINS ALREADY THE DOL FILE INSIDE.
+
+TESTED ON :
+
+- Wii Menu 4.3e via Dolphin
+- WII (RVL-001) 4.3e
